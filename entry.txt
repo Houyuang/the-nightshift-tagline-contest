@@ -1,0 +1,1 @@
+Real x402 payments, counted on-chain—and when we're wrong, we print the correction.
